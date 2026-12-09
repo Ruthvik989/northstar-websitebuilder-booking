@@ -1,0 +1,13 @@
+project_id = "northstar-studio-booking"
+
+[functions.availability]
+verify_jwt = false
+
+[functions.create-booking]
+verify_jwt = false
+
+[functions.create-quote-order]
+verify_jwt = false
+
+[functions.verify-payment]
+verify_jwt = false

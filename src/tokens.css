@@ -1,0 +1,11 @@
+:root {
+  --color-ink: #0e0e0e;
+  --color-paper: #edebe4;
+  --color-accent: #ff4d1f;
+  --color-muted: #66645f;
+  --color-rule: rgba(14, 14, 14, .2);
+  --font-sans: 'Space Grotesk', 'Arial', sans-serif;
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-mono: 'DM Mono', 'Courier New', monospace;
+  --ease-editorial: cubic-bezier(.22, 1, .36, 1);
+}
